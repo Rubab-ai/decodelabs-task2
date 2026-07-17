@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- The key to the kingdom: real device width, and zoom left ON for accessibility -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiln &amp; Ember — Coffee Roasters</title>
+  <meta name="description" content="Kiln & Ember is a small-batch coffee roastery. Browse single-origin beans, our roasting story, and visiting hours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a href="#top" class="site-header__logo" aria-label="Kiln and Ember, home">
+        <svg class="roast-dial" width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M16 3 A13 13 0 0 1 27.3 22" stroke="#8A9A8C" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M27.3 22 A13 13 0 0 1 4.7 22" stroke="#E8952F" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M4.7 22 A13 13 0 0 1 16 3" stroke="#5C4326" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <circle cx="16" cy="16" r="3" fill="#F2EDE3"/>
+          <line x1="16" y1="16" x2="22" y2="10" stroke="#F2EDE3" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="site-header__logo-text">Kiln &amp; Ember</span>
+      </a>
+
+      <!-- Desktop navigation: hidden on mobile, shown at 768px+ -->
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li><a class="primary-nav__link primary-nav__link--current" href="#top">Home</a></li>
+          <li><a class="primary-nav__link" href="#origins">Beans</a></li>
+          <li><a class="primary-nav__link" href="#story">Story</a></li>
+          <li><a class="primary-nav__link" href="#visit">Visit</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile hamburger trigger, built with the native Popover API — no JavaScript -->
+      <button class="menu-trigger" popovertarget="mobile-nav" aria-label="Open menu">
+        <span class="menu-trigger__icon"></span>
+      </button>
+      <nav id="mobile-nav" class="mobile-nav" popover aria-label="Mobile">
+        <ul class="mobile-nav__list">
+          <li><a class="mobile-nav__link" href="#top" popovertarget="mobile-nav" popovertargetaction="hide">Home</a></li>
+          <li><a class="mobile-nav__link" href="#origins" popovertarget="mobile-nav" popovertargetaction="hide">Beans</a></li>
+          <li><a class="mobile-nav__link" href="#story" popovertarget="mobile-nav" popovertargetaction="hide">Story</a></li>
+          <li><a class="mobile-nav__link" href="#visit" popovertarget="mobile-nav" popovertargetaction="hide">Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__inner">
+        <p class="hero__eyebrow">Small-batch · Roasted weekly</p>
+        <h1 id="hero-title" class="hero__title">Roasted slow, <em>brewed honest</em>.</h1>
+        <p class="hero__lede">We source single-origin greens directly from growers, roast in batches under 12kg, and bag every order within 48 hours of the drum.</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#origins">Shop This Week's Roast</a>
+          <a class="button button--ghost" href="#visit">Visit the Roastery</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="origins" class="section" aria-labelledby="origins-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 id="origins-title" class="section__title">This Week's Origins</h2>
+          <p class="section__sub">6 lots · updated every Monday</p>
+        </div>
+
+        <div class="origin-grid">
+          <article class="origin-card">
+            <div class="origin-card__frame">
+              <img class="origin-card__image" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=500&h=375&q=80" width="500" height="375" loading="lazy" alt="Roasted coffee beans in a wooden scoop" />
+            </div>
+            <div class="origin-card__body">
+              <div class="origin-card__top">
+                <h3 class="origin-card__name">Yirgacheffe, Ethiopia</h3>
+                <span class="origin-card__roast">Light Roast</span>
+              </div>
+              <p class="origin-card__notes">Jasmine, bergamot, and a clean, tea-like body.</p>
+              <div class="origin-card__footer">
+                <span class="origin-card__price">Rs. 1,450 / 250g</span>
+                <button class="button button--ghost" type="button">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="origin-card">
+            <div class="origin-card__frame">
+              <img class="origin-card__image" src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=500&h=375&q=80" width="500" height="375" loading="lazy" alt="Pour-over coffee brewing with steam rising from the cup" />
+            </div>
+            <div class="origin-card__body">
+              <div class="origin-card__top">
+                <h3 class="origin-card__name">Huila, Colombia</h3>
+                <span class="origin-card__roast">Medium Roast</span>
+              </div>
+              <p class="origin-card__notes">Red apple, brown sugar, and a soft caramel finish.</p>
+              <div class="origin-card__footer">
+                <span class="origin-card__price">Rs. 1,300 / 250g</span>
+                <button class="button button--ghost" type="button">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="origin-card">
+            <div class="origin-card__frame">
+              <img class="origin-card__image" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=500&h=375&q=80" width="500" height="375" loading="lazy" alt="Dark roasted coffee beans spread on a dark surface" />
+            </div>
+            <div class="origin-card__body">
+              <div class="origin-card__top">
+                <h3 class="origin-card__name">Mandheling, Sumatra</h3>
+                <span class="origin-card__roast">Dark Roast</span>
+              </div>
+              <p class="origin-card__notes">Cedar, dark chocolate, and a heavy, syrupy body.</p>
+              <div class="origin-card__footer">
+                <span class="origin-card__price">Rs. 1,250 / 250g</span>
+                <button class="button button--ghost" type="button">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="origin-card">
+            <div class="origin-card__frame">
+              <img class="origin-card__image" src="https://images.unsplash.com/photo-1524350876685-274059332603?auto=format&fit=crop&w=500&h=375&q=80" width="500" height="375" loading="lazy" alt="Espresso shot pouring into a small cup on a wooden counter" />
+            </div>
+            <div class="origin-card__body">
+              <div class="origin-card__top">
+                <h3 class="origin-card__name">Antigua, Guatemala</h3>
+                <span class="origin-card__roast">Medium-Dark</span>
+              </div>
+              <p class="origin-card__notes">Cocoa, toasted almond, and a bright citrus lift.</p>
+              <div class="origin-card__footer">
+                <span class="origin-card__price">Rs. 1,350 / 250g</span>
+                <button class="button button--ghost" type="button">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="origin-card">
+            <div class="origin-card__frame">
+              <img class="origin-card__image" src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=500&h=375&q=80" width="500" height="375" loading="lazy" alt="Bag of coffee beans next to a French press on a table" />
+            </div>
+            <div class="origin-card__body">
+              <div class="origin-card__top">
+                <h3 class="origin-card__name">Kirinyaga, Kenya</h3>
+                <span class="origin-card__roast">Light-Medium</span>
+              </div>
+              <p class="origin-card__notes">Blackcurrant, grapefruit, and a wine-like acidity.</p>
+              <div class="origin-card__footer">
+                <span class="origin-card__price">Rs. 1,500 / 250g</span>
+                <button class="button button--ghost" type="button">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="origin-card">
+            <div class="origin-card__frame">
+              <img class="origin-card__image" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=500&h=375&q=80" width="500" height="375" loading="lazy" alt="Latte art in a ceramic cup on a rustic wooden table" />
+            </div>
+            <div class="origin-card__body">
+              <div class="origin-card__top">
+                <h3 class="origin-card__name">House Blend</h3>
+                <span class="origin-card__roast">Medium Roast</span>
+              </div>
+              <p class="origin-card__notes">Our everyday cup — balanced, nutty, easy to love.</p>
+              <div class="origin-card__footer">
+                <span class="origin-card__price">Rs. 1,100 / 250g</span>
+                <button class="button button--ghost" type="button">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="section" aria-labelledby="story-title">
+      <div class="wrap story__inner">
+        <div class="story__frame">
+          <img class="story__image" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=700&h=525&q=80" width="700" height="525" loading="lazy" alt="Roaster tending to a drum roasting machine, checking bean color" />
+        </div>
+        <div class="story__text">
+          <h2 id="story-title" class="section__title">From Drum to Cup</h2>
+          <p class="story__copy">Every lot gets a roast profile built around what the bean actually wants — not a house style forced onto it. We cup each batch before it ships, and if it doesn't hold up, it doesn't go out.</p>
+          <p class="story__copy">Small batches mean more attention per kilo, and it means the roast on your shelf was pulled from the drum within the last two weeks, not the last two months.</p>
+          <dl class="story__stats">
+            <div>
+              <span class="story__stat-value">12kg</span>
+              <span class="story__stat-label">Max batch size</span>
+            </div>
+            <div>
+              <span class="story__stat-value">48h</span>
+              <span class="story__stat-label">Roast to ship</span>
+            </div>
+            <div>
+              <span class="story__stat-value">6</span>
+              <span class="story__stat-label">Origins in rotation</span>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="section section--last" aria-labelledby="visit-title">
+      <div class="wrap visit__inner">
+        <div class="visit__hours">
+          <h2 id="visit-title" class="section__title">Visit the Roastery</h2>
+          <p class="section__sub section__sub--spaced">Gulberg III, Lahore — cupping counter open daily</p>
+          <table class="hours">
+            <thead>
+              <tr>
+                <th scope="col">Day</th>
+                <th scope="col">Hours</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Mon – Fri</td><td>8:00 AM – 7:00 PM</td></tr>
+              <tr><td>Saturday</td><td>9:00 AM – 8:00 PM</td></tr>
+              <tr><td>Sunday</td><td>10:00 AM – 5:00 PM</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <form class="visit__form" action="#" method="post">
+          <div class="field">
+            <label class="field__label" for="name">Name</label>
+            <input class="field__input" type="text" id="name" name="name" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label class="field__label" for="email">Email</label>
+            <input class="field__input" type="email" id="email" name="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label class="field__label" for="message">Message</label>
+            <input class="field__input" type="text" id="message" name="message" placeholder="Wholesale, tours, or just say hi" />
+          </div>
+          <button class="button button--primary" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p class="site-footer__copy">&copy; 2026 Kiln &amp; Ember Coffee Roasters. Lahore, Pakistan.</p>
+      <ul class="site-footer__links">
+        <li><a class="site-footer__link" href="mailto:hello@kilnandember.coffee">hello@kilnandember.coffee</a></li>
+        <li><a class="site-footer__link" href="#top">Instagram</a></li>
+        <li><a class="site-footer__link" href="#top">Back to top</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
